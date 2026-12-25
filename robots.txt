@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kodrixide.duckdns.org/sitemap.xml
+Sitemap: https://kodrixide.zohaibbaig.com/sitemap.xml

@@ -11,7 +11,7 @@ jobs:
   ping:
     runs-on: ubuntu-latest
     env:
-      HOST: kodrixide.duckdns.org
+      HOST: kodrixide.zohaibbaig.com
       KEY: 504d53706fd23212de8b21b73d83aef9
     steps:
       - name: Wait for the site to redeploy
